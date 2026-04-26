@@ -1,19 +1,15 @@
-# PROJECT-Personal-Expense-and-Budget-Tracker
-Project for Software Engineering class.
+# Expense Tracker API
 
-# Expense Tracker (CLI)
-
-A command-line expense tracker built in Python. This project was developed to practice core programming concepts like data structures, file handling, and program flow.
-
-## Features
-- Add, view, update, and delete expenses
-- Save and load data from file
-- Calculate total expenses
+## Overview
+Building a REST API using FastAPI based on a CLI expense tracker.
 
 ## Tech
-- Python
+- Python  
+- FastAPI  
+- Uvicorn  
 
-## Run
+## Status
+🚧 In progress
 
-```bash
-python main.py
+## Notes
+This project is currently being developed to convert a command-line expense tracker into a web API.
